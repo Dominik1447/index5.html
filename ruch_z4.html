@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Ruchniewicz Z4_html</title>
+</head>
+<body>
+
+<h1><u>Sposoby podłączania CSS do kodu strony WWW</u></h1>
+
+<table border="1" width="100%">
+    <tr>
+        <td>
+            <h2><u><b>1. Zewnętrzny arkusz stylów</b></u></h2>
+            <p>Arkusz CSS znajduje się w osobnym pliku z rozszerzeniem .css. Dołączamy go w sekcji head za pomocą znacznika link.</p>
+            <b>Składnia teoretyczna:</b><br>
+            <textarea rows="5" cols="75" readonly>
+<head>
+    <link rel="Stylesheet" type="text/css" href="style.css">
+</head>
+            </textarea>
+        </td>
+    </tr>
+</table>
+
+<br>
+
+<table border="1" width="100%">
+    <tr>
+        <td>
+            <h2><u><b>2. Styl lokalny (wpisany, liniowy)</b></u></h2>
+            <p>Styl lokalny dopisujemy bezpośrednio do wybranego znacznika HTML za pomocą atrybutu style. Formatowanie dotyczy tylko tego elementu.</p>
+            <b>Składnia teoretyczna:</b><br>
+            <textarea rows="3" cols="75" readonly>
+<selektor style="cecha1: wartość1; cecha2: wartość2;">treść</selektor>
+            </textarea>
+        </td>
+    </tr>
+</table>
+
+<br>
+
+<table border="1" width="100%">
+    <tr>
+        <td>
+            <h2><u><b>3. Wewnętrzny arkusz stylów</b></u></h2>
+            <p>Wewnętrzny arkusz stylów umieszczamy w sekcji head dokumentu HTML, pomiędzy znacznikami style. Można nim formatować wiele elementów na stronie.</p>
+            <b>Składnia teoretyczna:</b><br>
+            <textarea rows="7" cols="75" readonly>
+<head>
+    <style type="text/css">
+        selektor1 {
+            cecha: wartość;
+            cecha2: wartość2;
+        }
+    </style>
+</head>
+            </textarea>
+        </td>
+    </tr>
+</table>
+
+<br>
+
+<table border="1" width="100%">
+    <tr>
+        <td>
+            <h2><u><b>4. Alternatywny arkusz stylów</b></u></h2>
+            <p>Pozwala dołączyć kilka arkuszy stylów i nadać im nazwy. Użytkownik może wybrać inny wygląd strony.</p>
+            <b>Składnia teoretyczna:</b><br>
+            <textarea rows="6" cols="85" readonly>
+<head>
+    <link rel="Stylesheet" type="text/css" href="style.css" title="Nazwa domyślna">
+    <link rel="Alternate stylesheet" type="text/css" href="style1.css" title="Nazwa 1">
+    <link rel="Alternate stylesheet" type="text/css" href="style2.css" title="Nazwa 2">
+</head>
+            </textarea>
+        </td>
+    </tr>
+</table>
+
+<br>
+
+<table border="1" width="100%">
+    <tr>
+        <td>
+            <h2><u><b>5. Import arkusza stylów</b></u></h2>
+            <p>Import arkusza stylów umożliwia wczytanie zewnętrznego pliku CSS za pomocą polecenia @import umieszczonego w znaczniku style.</p>
+            <b>Składnia teoretyczna:</b><br>
+            <textarea rows="5" cols="75" readonly>
+<style type="text/css">
+    @import url("style.css");
+</style>
+            </textarea>
+        </td>
+    </tr>
+</table>
+
+<!-- Dominik Ruchniewicz, 11.12.2026 -->
+<!-- Ruchniewicz Z4_html -->
+
+</body>
+</html>
